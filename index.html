@@ -64,24 +64,92 @@
 							<article id="legal">
 								<h2 class="major">Privacy Policy</h2>
 								<span class="image main"><img src="images/pic03.jpg" alt="" /></span>
-								<p>Dopamine Menu</p> 
+								<p>Select an app to read its privacy policy.</p>
+								<ul class="actions stacked">
+									<li><button type="button" class="button primary fit" data-policy="dopamine-menu">Dopamine Menu</button></li>
+									<li><button type="button" class="button primary fit" data-policy="choosly">Choosly</button></li>
+									<li><button type="button" class="button primary fit" data-policy="prolactitrack">Prolactitrack</button></li>
+									<li><button type="button" class="button primary fit" data-policy="prompt-and-pencil">Prompt and Pencil</button></li>
+									<li><button type="button" class="button primary fit" data-policy="chips-charms">Chip's Charms</button></li>
+								</ul>
 
-									<p>Privacy policy</p> 
-									
-									<p>Information Collection</p>
-									<p>Dopamine Menu does not collect any personal information. All activity choices you add are stored locally on your device using UserDefaults and are not transmitted anywhere else. </p>
-									 
-									<p>Data Storage</p>
-									<p>Your custom activities are stored locally on your device and can be deleted at any time by removing them through the app interface. </p>
-									
-									<p>Third Party Services</p>
-									<p>We do not use any third-party services or analytics tools that would collect or transmit your data. </p>
-									
-									<p>Changes to Privacy Policy</p>
-									<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p> 
-									
-									<p>Contact</p>
-									<p>Rachael@inmind.com</p> 
+								<div id="policy-modal" class="policy-modal" hidden>
+									<div class="policy-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="policy-modal-title">
+										<button type="button" class="policy-modal-close" aria-label="Close privacy policy">Close</button>
+										<div class="policy-modal-content">
+											<section id="policy-dopamine-menu" class="policy-panel">
+												<h3 id="policy-modal-title" class="major">Dopamine Menu</h3>
+												<h4>Privacy Policy</h4>
+												<h4>Information Collection</h4>
+												<p>Dopamine Menu does not collect any personal information. All activity choices you add are stored locally on your device using UserDefaults and are not transmitted anywhere else.</p>
+												<h4>Data Storage</h4>
+												<p>Your custom activities are stored locally on your device and can be deleted at any time by removing them through the app interface.</p>
+												<h4>Third Party Services</h4>
+												<p>We do not use any third-party services or analytics tools that would collect or transmit your data.</p>
+												<h4>Changes to Privacy Policy</h4>
+												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
+												<h4>Contact</h4>
+												<p>Rachael@inmind.com</p>
+											</section>
+											<section id="policy-choosly" class="policy-panel">
+												<h3 class="major">Choosly</h3>
+												<h4>Privacy Policy</h4>
+												<h4>Information Collection</h4>
+												<p>Choosly does not collect any personal information. Choices and settings you add are stored locally on your device and are not transmitted anywhere else.</p>
+												<h4>Data Storage</h4>
+												<p>Your data is stored locally on your device and can be deleted at any time by removing it through the app interface or by deleting the app.</p>
+												<h4>Third Party Services</h4>
+												<p>We do not use any third-party services or analytics tools that would collect or transmit your data.</p>
+												<h4>Changes to Privacy Policy</h4>
+												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
+												<h4>Contact</h4>
+												<p>Rachael@inmind.com</p>
+											</section>
+											<section id="policy-prolactitrack" class="policy-panel">
+												<h3 class="major">Prolactitrack</h3>
+												<h4>Privacy Policy</h4>
+												<h4>Information Collection</h4>
+												<p>Prolactitrack does not collect any personal information. Entries you add are stored locally on your device and are not transmitted anywhere else.</p>
+												<h4>Data Storage</h4>
+												<p>Your data is stored locally on your device and can be deleted at any time by removing it through the app interface or by deleting the app.</p>
+												<h4>Third Party Services</h4>
+												<p>We do not use any third-party services or analytics tools that would collect or transmit your data.</p>
+												<h4>Changes to Privacy Policy</h4>
+												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
+												<h4>Contact</h4>
+												<p>Rachael@inmind.com</p>
+											</section>
+											<section id="policy-prompt-and-pencil" class="policy-panel">
+												<h3 class="major">Prompt and Pencil</h3>
+												<h4>Privacy Policy</h4>
+												<h4>Information Collection</h4>
+												<p>Prompt and Pencil does not collect any personal information. Writing, prompts, and settings you add are stored locally on your device and are not transmitted anywhere else.</p>
+												<h4>Data Storage</h4>
+												<p>Your data is stored locally on your device and can be deleted at any time by removing it through the app interface or by deleting the app.</p>
+												<h4>Third Party Services</h4>
+												<p>We do not use any third-party services or analytics tools that would collect or transmit your data.</p>
+												<h4>Changes to Privacy Policy</h4>
+												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
+												<h4>Contact</h4>
+												<p>Rachael@inmind.com</p>
+											</section>
+											<section id="policy-chips-charms" class="policy-panel">
+												<h3 class="major">Chip's Charms</h3>
+												<h4>Privacy Policy</h4>
+												<h4>Information Collection</h4>
+												<p>Chip's Charms does not collect any personal information. Game progress and settings are stored locally on your device and are not transmitted anywhere else.</p>
+												<h4>Data Storage</h4>
+												<p>Your data is stored locally on your device and can be deleted at any time by removing it through the app interface or by deleting the app.</p>
+												<h4>Third Party Services</h4>
+												<p>We do not use any third-party services or analytics tools that would collect or transmit your data.</p>
+												<h4>Changes to Privacy Policy</h4>
+												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
+												<h4>Contact</h4>
+												<p>Rachael@inmind.com</p>
+											</section>
+										</div>
+									</div>
+								</div>
 							</article>
 
 						<!-- Contact -->
@@ -375,6 +443,66 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script>
+				(function() {
+					var modal = document.getElementById('policy-modal');
+					var closeBtn = modal.querySelector('.policy-modal-close');
+					var panels = modal.querySelectorAll('.policy-panel');
+					var title = document.getElementById('policy-modal-title');
+
+					function openPolicy(id) {
+						var panel = document.getElementById('policy-' + id);
+						if (!panel)
+							return;
+
+						panels.forEach(function(p) { p.classList.remove('is-active'); });
+						panel.classList.add('is-active');
+
+						var heading = panel.querySelector('h3');
+						if (heading && title && heading !== title)
+							title.id = '';
+						if (heading)
+							heading.id = 'policy-modal-title';
+
+						modal.hidden = false;
+						modal.classList.add('is-open');
+						document.body.classList.add('is-policy-modal-visible');
+					}
+
+					function closePolicy() {
+						modal.classList.remove('is-open');
+						modal.hidden = true;
+						document.body.classList.remove('is-policy-modal-visible');
+						panels.forEach(function(p) { p.classList.remove('is-active'); });
+					}
+
+					document.querySelectorAll('[data-policy]').forEach(function(button) {
+						button.addEventListener('click', function(event) {
+							event.preventDefault();
+							event.stopPropagation();
+							openPolicy(button.getAttribute('data-policy'));
+						});
+					});
+
+					closeBtn.addEventListener('click', function(event) {
+						event.preventDefault();
+						event.stopPropagation();
+						closePolicy();
+					});
+
+					modal.addEventListener('click', function(event) {
+						if (event.target === modal)
+							closePolicy();
+					});
+
+					window.addEventListener('keyup', function(event) {
+						if (event.keyCode === 27 && document.body.classList.contains('is-policy-modal-visible')) {
+							event.stopImmediatePropagation();
+							closePolicy();
+						}
+					}, true);
+				})();
+			</script>
 
 	</body>
 </html>

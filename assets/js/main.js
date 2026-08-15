@@ -320,6 +320,10 @@
 
 					case 27:
 
+						// Policy popup open? Let that close first.
+							if ($body.hasClass('is-policy-modal-visible'))
+								break;
+
 						// Article visible? Hide.
 							if ($body.hasClass('is-article-visible'))
 								$main._hide(true);
