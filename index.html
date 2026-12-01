@@ -10,7 +10,10 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<script src="https://kit.fontawesome.com/9d5176f88f.js" crossorigin="anonymous"></script>
+		<link rel="preload" href="assets/fonts/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin />
+		<link rel="stylesheet" href="assets/css/fonts.css" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/brand.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -25,7 +28,12 @@
 						</div>
 						<div class="content">
 							<div class="inner">
-								<h1>Rachael Rose Digital</h1>
+								<h1>
+									<svg class="sparkle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.5L13.8 10.2L22.5 12L13.8 13.8L12 22.5L10.2 13.8L1.5 12L10.2 10.2L12 1.5Z" fill="currentColor"/></svg>
+									Rachael Rose Digital
+									<svg class="sparkle sparkle--rose" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.5L13.8 10.2L22.5 12L13.8 13.8L12 22.5L10.2 13.8L1.5 12L10.2 10.2L12 1.5Z" fill="currentColor"/></svg>
+								</h1>
+								<span class="script-accent" aria-hidden="true">handmade &amp; warm</span>
 								<p>A fully responsive site template designed by <a href="https://html5up.net">HTML5 UP</a> and released<br />
 								for free under the <a href="https://html5up.net/license">Creative Commons</a> license.</p>
 							</div>
@@ -47,15 +55,24 @@
 						<!-- Intro -->
 							<article id="about">
 								<h2 class="major">About</h2>
-								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
+								<span class="arch-frame image main">
+									<span class="arch-inner"><img src="images/pic01.jpg" alt="" width="480" height="640" /></span>
+								</span>
 								<p>Aenean ornare velit lacus, ac varius enim ullamcorper eu. Proin aliquam facilisis ante interdum congue. Integer mollis, nisl amet convallis, porttitor magna ullamcorper, amet egestas mauris. Ut magna finibus nisi nec lacinia. Nam maximus erat id euismod egestas. By the way, check out my <a href="#work">awesome work</a>.</p>
 								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
+								<section class="certifications" aria-labelledby="certifications-heading">
+									<h3 id="certifications-heading" class="certifications__heading">Certifications</h3>
+									<p class="script-accent certifications__accent" aria-hidden="true">credentials &amp; learning</p>
+									<ul class="certifications__list" id="certifications-list"></ul>
+								</section>
 							</article>
 
 						<!-- Work -->
 							<article id="work">
 								<h2 class="major">Work</h2>
-								<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
+								<span class="arch-frame image main">
+									<span class="arch-inner"><img src="images/pic02.jpg" alt="" width="480" height="640" /></span>
+								</span>
 								<p>Adipiscing magna sed dolor elit. Praesent eleifend dignissim arcu, at eleifend sapien imperdiet ac. Aliquam erat volutpat. Praesent urna nisi, fringila lorem et vehicula lacinia quam. Integer sollicitudin mauris nec lorem luctus ultrices.</p>
 								<p>Nullam et orci eu lorem consequat tincidunt vivamus et sagittis libero. Mauris aliquet magna magna sed nunc rhoncus pharetra. Pellentesque condimentum sem. In efficitur ligula tate urna. Maecenas laoreet massa vel lacinia pellentesque lorem ipsum dolor. Nullam et orci eu lorem consequat tincidunt. Vivamus et sagittis libero. Mauris aliquet magna magna sed nunc rhoncus amet feugiat tempus.</p>
 							</article>
@@ -63,7 +80,9 @@
 						<!-- Legal -->
 							<article id="legal">
 								<h2 class="major">Privacy Policy</h2>
-								<span class="image main"><img src="images/pic03.jpg" alt="" /></span>
+								<span class="arch-frame image main">
+									<span class="arch-inner"><img src="images/pic03.jpg" alt="" width="480" height="640" /></span>
+								</span>
 								<p>Select an app to read its privacy policy.</p>
 								<ul class="actions stacked">
 									<li><button type="button" class="button primary fit" data-policy="dopamine-menu">Dopamine Menu</button></li>
@@ -76,8 +95,10 @@
 								<div id="policy-modal" class="policy-modal" hidden>
 									<div class="policy-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="policy-modal-title">
 										<button type="button" class="policy-modal-close" aria-label="Close privacy policy">Close</button>
-										<div class="policy-modal-content">
-											<section id="policy-dopamine-menu" class="policy-panel">
+										<div class="policy-modal-panels">
+											<section id="policy-dopamine-menu" class="policy-panel" data-app-color="dopamine-menu">
+												<div class="policy-app-banner" aria-hidden="true"></div>
+												<div class="policy-panel-body">
 												<h3 id="policy-modal-title" class="major">Dopamine Menu</h3>
 												<h4>Privacy Policy</h4>
 												<h4>Information Collection</h4>
@@ -90,8 +111,11 @@
 												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
 												<h4>Contact</h4>
 												<p>Rachael@inmind.com</p>
+												</div>
 											</section>
-											<section id="policy-choosly" class="policy-panel">
+											<section id="policy-choosly" class="policy-panel" data-app-color="choosly">
+												<div class="policy-app-banner" aria-hidden="true"></div>
+												<div class="policy-panel-body">
 												<h3 class="major">Choosly</h3>
 												<p>Last updated: August 14, 2026</p>
 												<p>Choosly does not track you. We don’t use analytics, we don’t sell your data, and we don’t build a profile of you.</p>
@@ -103,8 +127,11 @@
 												<p>Choosly is not directed at children under 13, and we don’t knowingly collect personal information from children.</p>
 												<p>If this policy changes, we’ll update the date at the top of this page. Continued use of the app after an update means you accept the revised policy.</p>
 												<p>Questions about privacy? Email <a href="mailto:rachael.inmind@gmail.com">rachael.inmind@gmail.com</a>.</p>
+												</div>
 											</section>
-											<section id="policy-prolactitrack" class="policy-panel">
+											<section id="policy-prolactitrack" class="policy-panel" data-app-color="prolactitrack">
+												<div class="policy-app-banner" aria-hidden="true"></div>
+												<div class="policy-panel-body">
 												<h3 class="major">Prolactitrack</h3>
 												<h4>Privacy Policy</h4>
 												<h4>Information Collection</h4>
@@ -117,8 +144,11 @@
 												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
 												<h4>Contact</h4>
 												<p>Rachael@inmind.com</p>
+												</div>
 											</section>
-											<section id="policy-prompt-and-pencil" class="policy-panel">
+											<section id="policy-prompt-and-pencil" class="policy-panel" data-app-color="prompt-and-pencil">
+												<div class="policy-app-banner" aria-hidden="true"></div>
+												<div class="policy-panel-body">
 												<h3 class="major">Prompt and Pencil</h3>
 												<h4>Privacy Policy</h4>
 												<h4>Information Collection</h4>
@@ -131,8 +161,11 @@
 												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
 												<h4>Contact</h4>
 												<p>Rachael@inmind.com</p>
+												</div>
 											</section>
-											<section id="policy-chips-charms" class="policy-panel">
+											<section id="policy-chips-charms" class="policy-panel" data-app-color="chips-charms">
+												<div class="policy-app-banner" aria-hidden="true"></div>
+												<div class="policy-panel-body">
 												<h3 class="major">Chip's Charms</h3>
 												<h4>Privacy Policy</h4>
 												<h4>Information Collection</h4>
@@ -145,6 +178,7 @@
 												<p>Any changes to this privacy policy will be reflected in an updated version of the app.</p>
 												<h4>Contact</h4>
 												<p>Rachael@inmind.com</p>
+												</div>
 											</section>
 										</div>
 									</div>
@@ -442,7 +476,52 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="data/certifications.js"></script>
 			<script>
+				(function() {
+					var list = document.getElementById('certifications-list');
+					var items = window.CERTIFICATIONS || [];
+					if (list) {
+						list.innerHTML = items.map(function(cert) {
+							var soon = cert.status === 'coming-soon';
+							var classes = 'cert-card' + (soon ? ' cert-card--soon' : '');
+							var badge = cert.badge
+								? '<div class="arch-frame cert-card__badge"><span class="arch-inner"><img src="' + cert.badge + '" alt="" width="96" height="128" /></span></div>'
+								: '';
+							var metaParts = [];
+							if (cert.issuer) metaParts.push(cert.issuer);
+							if (cert.year) metaParts.push(cert.year);
+							var meta = metaParts.length
+								? '<p class="cert-card__meta">' + metaParts.join(' · ') + '</p>'
+								: '';
+							var sticker = soon
+								? '<span class="sticker-tag cert-card__sticker" aria-hidden="true">Coming soon</span>'
+								: '';
+							var link = (!soon && cert.link)
+								? '<a class="cert-card__link" href="' + cert.link + '" target="_blank" rel="noopener noreferrer">View credential</a>'
+								: '';
+							return '<li class="' + classes + '">' +
+								sticker + badge +
+								'<p class="cert-card__name">' + cert.name + '</p>' +
+								meta + link +
+								'</li>';
+						}).join('');
+					}
+
+					var navLinks = document.querySelectorAll('#header nav a[href^="#"]');
+					function syncNav() {
+						var hash = location.hash || '';
+						navLinks.forEach(function(link) {
+							var active = hash && link.getAttribute('href') === hash;
+							link.classList.toggle('is-active', !!active);
+							if (active) link.setAttribute('aria-current', 'page');
+							else link.removeAttribute('aria-current');
+						});
+					}
+					window.addEventListener('hashchange', syncNav);
+					syncNav();
+				})();
+
 				(function() {
 					var modal = document.getElementById('policy-modal');
 					var closeBtn = modal.querySelector('.policy-modal-close');
